@@ -1,0 +1,9 @@
+# Bu bir ŞABLONDUR. Gerçek değerlerle doldurup `key.properties` adıyla kaydet.
+# key.properties git'e GİRMEZ (android/.gitignore ile korunuyor).
+# Gerçek şifreni BU dosyaya değil, key.properties'e yaz.
+# storeFile: keytool ile oluşturduğun .jks dosyasının TAM yolu.
+
+storePassword=KEYSTORE_SIFREN
+keyPassword=ANAHTAR_SIFREN
+keyAlias=upload
+storeFile=/Users/ibrahimyasar/bebeSepeti-upload-keystore.jks
